@@ -1,15 +1,18 @@
-import * as clipboardItem from './clipboarditem.js'
-import * as elementCheckVisibility from './element-checkvisibility.js'
-import * as navigatorClipboard from './navigator-clipboard.js'
-import * as withResolvers from './promise-withResolvers.js'
 import * as requestIdleCallback from './requestidlecallback.js'
-import * as popover from '@oddbird/popover-polyfill/fn'
+import * as scheduler from './scheduler.js'
 import * as commandAndCommandFor from 'invokers-polyfill/fn'
-import * as objectGroupBy from './object-groupby.js'
-import * as mapGroupBy from './map-groupby.js'
 import * as promiseTry from './promise-try.js'
+import * as errorIsError from './error-is-error.js'
 import * as iteratorHelpers from './iterator-helpers.js'
-import * as setMethods from './set-methods.js'
+import * as iteratorConcat from './iterator-concat.js'
+import * as explicitResourceManagement from './explicit-resource-management.js'
+import * as urlParse from './url-parse.js'
+import * as bytes from './bytes.js'
+import * as regexpEscape from './regexp-escape.js'
+import * as uint8ArrayBase64 from './uint8array-base64.js'
+import * as mapGetOrInsert from './map-get-or-insert.js'
+import * as readableStreamIteration from './readable-stream-iteration.js'
+import * as dialogRequestClose from './dialog-request-close.js'
 
 let supportsModalPseudo = false
 try {
@@ -35,9 +38,20 @@ export const baseSupport =
   'at' in String.prototype &&
   'at' in Array.prototype &&
   'hasOwn' in Object &&
+  // ES2023
+  'toSorted' in Array.prototype &&
+  'toReversed' in Array.prototype &&
+  'toSpliced' in Array.prototype &&
+  'with' in Array.prototype &&
+  'findLast' in Array.prototype &&
+  'findLastIndex' in Array.prototype &&
+  // ES2024
+  'toWellFormed' in String.prototype &&
+  'isWellFormed' in String.prototype &&
   // ESNext
   'abort' in AbortSignal &&
   'timeout' in AbortSignal &&
+  'any' in AbortSignal &&
   // DOM / HTML and other specs
   typeof queueMicrotask === 'function' &&
   typeof HTMLDialogElement === 'function' &&
@@ -47,22 +61,41 @@ export const baseSupport =
   'randomUUID' in crypto &&
   'replaceChildren' in Element.prototype &&
   'requestSubmit' in HTMLFormElement.prototype &&
+  'canParse' in URL &&
+  'reportError' in globalThis &&
+  // ES2025
+  typeof Set === 'function' &&
+  'union' in Set.prototype &&
+  'intersection' in Set.prototype &&
+  'difference' in Set.prototype &&
+  'symmetricDifference' in Set.prototype &&
+  'isSubsetOf' in Set.prototype &&
+  'isSupersetOf' in Set.prototype &&
+  'isDisjointFrom' in Set.prototype &&
+  // Floor gates: members that raise the runtime floor of Chrome and Safari to the browserslist target
+  typeof ShadowRoot === 'function' &&
+  'clonable' in ShadowRoot.prototype &&
+  typeof CSSImportRule === 'function' &&
+  'supportsText' in CSSImportRule.prototype &&
   // 'requestIdleCallback' in window && // Polyfilled
   true
 
 export const polyfills = {
-  clipboardItem,
-  elementCheckVisibility,
-  navigatorClipboard,
   requestIdleCallback,
-  withResolvers,
-  popover,
+  scheduler,
   commandAndCommandFor,
-  objectGroupBy,
-  mapGroupBy,
   promiseTry,
+  errorIsError,
   iteratorHelpers,
-  setMethods,
+  iteratorConcat,
+  explicitResourceManagement,
+  urlParse,
+  bytes,
+  regexpEscape,
+  uint8ArrayBase64,
+  mapGetOrInsert,
+  readableStreamIteration,
+  dialogRequestClose,
 }
 
 export function isSupported() {

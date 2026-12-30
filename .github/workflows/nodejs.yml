@@ -1,6 +1,9 @@
 name: Node CI
 
-on: [push, pull_request]
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -19,3 +22,5 @@ jobs:
       - run: npm test
         env:
           CI: true
+      - run: npm run build
+      - run: npm run build:docs

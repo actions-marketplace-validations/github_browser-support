@@ -1,0 +1,662 @@
+[
+  {
+    "kind": "polyfill",
+    "name": "requestIdleCallback",
+    "polyfill": "requestIdleCallback",
+    "bcd": [
+      "api.Window.requestIdleCallback"
+    ],
+    "global": [
+      "globalThis",
+      "requestIdleCallback"
+    ]
+  },
+  {
+    "kind": "polyfill",
+    "name": "Prioritized Task Scheduling (scheduler)",
+    "polyfill": "scheduler",
+    "bcd": [
+      "api.Scheduler",
+      "api.Scheduler.postTask",
+      "api.Scheduler.yield",
+      "api.TaskController",
+      "api.TaskController.setPriority",
+      "api.TaskSignal",
+      "api.TaskSignal.priority",
+      "api.TaskPriorityChangeEvent",
+      "api.scheduler"
+    ],
+    "global": [
+      "globalThis",
+      "scheduler"
+    ]
+  },
+  {
+    "kind": "polyfill",
+    "name": "command & commandfor",
+    "polyfill": "commandAndCommandFor",
+    "bcd": [
+      "api.HTMLButtonElement.command",
+      "api.HTMLButtonElement.commandForElement"
+    ],
+    "global": [
+      "HTMLButtonElement.prototype",
+      "command"
+    ]
+  },
+  {
+    "kind": "polyfill",
+    "name": "Promise.try",
+    "polyfill": "promiseTry",
+    "bcd": [
+      "javascript.builtins.Promise.try"
+    ],
+    "global": [
+      "Promise",
+      "try"
+    ]
+  },
+  {
+    "kind": "polyfill",
+    "name": "Error.isError()",
+    "polyfill": "errorIsError",
+    "bcd": [
+      "javascript.builtins.Error.isError"
+    ],
+    "global": [
+      "Error",
+      "isError"
+    ]
+  },
+  {
+    "kind": "polyfill",
+    "name": "Iterator helpers",
+    "polyfill": "iteratorHelpers",
+    "bcd": [
+      "javascript.builtins.Iterator.from",
+      "javascript.builtins.Iterator.map",
+      "javascript.builtins.Iterator.filter",
+      "javascript.builtins.Iterator.take",
+      "javascript.builtins.Iterator.drop",
+      "javascript.builtins.Iterator.flatMap",
+      "javascript.builtins.Iterator.reduce",
+      "javascript.builtins.Iterator.toArray",
+      "javascript.builtins.Iterator.forEach",
+      "javascript.builtins.Iterator.some",
+      "javascript.builtins.Iterator.every",
+      "javascript.builtins.Iterator.find"
+    ],
+    "global": [
+      "globalThis",
+      "Iterator"
+    ]
+  },
+  {
+    "kind": "polyfill",
+    "name": "Iterator.concat()",
+    "polyfill": "iteratorConcat",
+    "bcd": [
+      "javascript.builtins.Iterator.concat"
+    ],
+    "global": [
+      "Iterator",
+      "concat"
+    ]
+  },
+  {
+    "kind": "polyfill",
+    "name": "Explicit resource management",
+    "polyfill": "explicitResourceManagement",
+    "bcd": [
+      "javascript.builtins.Symbol.dispose",
+      "javascript.builtins.Symbol.asyncDispose",
+      "javascript.builtins.SuppressedError",
+      "javascript.builtins.DisposableStack",
+      "javascript.builtins.AsyncDisposableStack",
+      "javascript.builtins.Iterator.@@dispose",
+      "javascript.builtins.AsyncIterator.@@asyncDispose"
+    ],
+    "global": [
+      "globalThis",
+      "AsyncDisposableStack"
+    ]
+  },
+  {
+    "kind": "polyfill",
+    "name": "URL.parse()",
+    "polyfill": "urlParse",
+    "bcd": [
+      "api.URL.parse_static"
+    ],
+    "global": [
+      "URL",
+      "parse"
+    ]
+  },
+  {
+    "kind": "polyfill",
+    "name": "bytes() on Request, Response and Blob",
+    "polyfill": "bytes",
+    "bcd": [
+      "api.Request.bytes",
+      "api.Response.bytes",
+      "api.Blob.bytes"
+    ],
+    "global": [
+      "Blob.prototype",
+      "bytes"
+    ]
+  },
+  {
+    "kind": "polyfill",
+    "name": "RegExp.escape()",
+    "polyfill": "regexpEscape",
+    "bcd": [
+      "javascript.builtins.RegExp.escape"
+    ],
+    "global": [
+      "RegExp",
+      "escape"
+    ]
+  },
+  {
+    "kind": "polyfill",
+    "name": "Uint8Array base64 and hex",
+    "polyfill": "uint8ArrayBase64",
+    "bcd": [
+      "javascript.builtins.Uint8Array.fromBase64",
+      "javascript.builtins.Uint8Array.fromHex",
+      "javascript.builtins.Uint8Array.setFromBase64",
+      "javascript.builtins.Uint8Array.setFromHex",
+      "javascript.builtins.Uint8Array.toBase64",
+      "javascript.builtins.Uint8Array.toHex"
+    ],
+    "global": [
+      "Uint8Array",
+      "fromBase64"
+    ]
+  },
+  {
+    "kind": "polyfill",
+    "name": "Map and WeakMap getOrInsert",
+    "polyfill": "mapGetOrInsert",
+    "bcd": [
+      "javascript.builtins.Map.getOrInsert",
+      "javascript.builtins.Map.getOrInsertComputed",
+      "javascript.builtins.WeakMap.getOrInsert",
+      "javascript.builtins.WeakMap.getOrInsertComputed"
+    ],
+    "global": [
+      "WeakMap.prototype",
+      "getOrInsertComputed"
+    ]
+  },
+  {
+    "kind": "polyfill",
+    "name": "ReadableStream async iteration",
+    "polyfill": "readableStreamIteration",
+    "bcd": [
+      "api.ReadableStream.@@asyncIterator",
+      "api.ReadableStream.values"
+    ],
+    "global": [
+      "ReadableStream.prototype",
+      "values"
+    ]
+  },
+  {
+    "kind": "polyfill",
+    "name": "HTMLDialogElement.requestClose()",
+    "polyfill": "dialogRequestClose",
+    "bcd": [
+      "api.HTMLDialogElement.requestClose"
+    ],
+    "global": [
+      "HTMLDialogElement.prototype",
+      "requestClose"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "globalThis",
+    "bcd": [
+      "javascript.builtins.globalThis"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "Object.fromEntries",
+    "bcd": [
+      "javascript.builtins.Object.fromEntries"
+    ],
+    "global": [
+      "Object",
+      "fromEntries"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "Array.prototype.flatMap",
+    "bcd": [
+      "javascript.builtins.Array.flatMap"
+    ],
+    "global": [
+      "Array.prototype",
+      "flatMap"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "String.prototype.trimEnd",
+    "bcd": [
+      "javascript.builtins.String.trimEnd"
+    ],
+    "global": [
+      "String.prototype",
+      "trimEnd"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "Promise.allSettled",
+    "bcd": [
+      "javascript.builtins.Promise.allSettled"
+    ],
+    "global": [
+      "Promise",
+      "allSettled"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "String.prototype.matchAll",
+    "bcd": [
+      "javascript.builtins.String.matchAll"
+    ],
+    "global": [
+      "String.prototype",
+      "matchAll"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "String.prototype.replaceAll",
+    "bcd": [
+      "javascript.builtins.String.replaceAll"
+    ],
+    "global": [
+      "String.prototype",
+      "replaceAll"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "Promise.any",
+    "bcd": [
+      "javascript.builtins.Promise.any"
+    ],
+    "global": [
+      "Promise",
+      "any"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "String.prototype.at",
+    "bcd": [
+      "javascript.builtins.String.at"
+    ],
+    "global": [
+      "String.prototype",
+      "at"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "Array.prototype.at",
+    "bcd": [
+      "javascript.builtins.Array.at"
+    ],
+    "global": [
+      "Array.prototype",
+      "at"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "Object.hasOwn",
+    "bcd": [
+      "javascript.builtins.Object.hasOwn"
+    ],
+    "global": [
+      "Object",
+      "hasOwn"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "Array.prototype.toSorted",
+    "bcd": [
+      "javascript.builtins.Array.toSorted"
+    ],
+    "global": [
+      "Array.prototype",
+      "toSorted"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "Array.prototype.toReversed",
+    "bcd": [
+      "javascript.builtins.Array.toReversed"
+    ],
+    "global": [
+      "Array.prototype",
+      "toReversed"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "Array.prototype.toSpliced",
+    "bcd": [
+      "javascript.builtins.Array.toSpliced"
+    ],
+    "global": [
+      "Array.prototype",
+      "toSpliced"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "Array.prototype.with",
+    "bcd": [
+      "javascript.builtins.Array.with"
+    ],
+    "global": [
+      "Array.prototype",
+      "with"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "Array.prototype.findLast",
+    "bcd": [
+      "javascript.builtins.Array.findLast"
+    ],
+    "global": [
+      "Array.prototype",
+      "findLast"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "Array.prototype.findLastIndex",
+    "bcd": [
+      "javascript.builtins.Array.findLastIndex"
+    ],
+    "global": [
+      "Array.prototype",
+      "findLastIndex"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "String.prototype.toWellFormed",
+    "bcd": [
+      "javascript.builtins.String.toWellFormed"
+    ],
+    "global": [
+      "String.prototype",
+      "toWellFormed"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "String.prototype.isWellFormed",
+    "bcd": [
+      "javascript.builtins.String.isWellFormed"
+    ],
+    "global": [
+      "String.prototype",
+      "isWellFormed"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "AbortSignal.abort",
+    "bcd": [
+      "api.AbortSignal.abort_static"
+    ],
+    "global": [
+      "AbortSignal",
+      "abort"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "AbortSignal.timeout",
+    "bcd": [
+      "api.AbortSignal.timeout_static"
+    ],
+    "global": [
+      "AbortSignal",
+      "timeout"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "AbortSignal.any",
+    "bcd": [
+      "api.AbortSignal.any_static"
+    ],
+    "global": [
+      "AbortSignal",
+      "any"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "queueMicrotask",
+    "bcd": [
+      "api.queueMicrotask"
+    ],
+    "global": [
+      "globalThis",
+      "queueMicrotask"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "HTMLDialogElement",
+    "bcd": [
+      "api.HTMLDialogElement"
+    ],
+    "global": [
+      "globalThis",
+      "HTMLDialogElement"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": ":modal",
+    "bcd": [
+      "css.selectors.modal"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "AggregateError",
+    "bcd": [
+      "javascript.builtins.AggregateError"
+    ],
+    "global": [
+      "globalThis",
+      "AggregateError"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "BroadcastChannel",
+    "bcd": [
+      "api.BroadcastChannel"
+    ],
+    "global": [
+      "globalThis",
+      "BroadcastChannel"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "crypto.randomUUID",
+    "bcd": [
+      "api.Crypto.randomUUID"
+    ],
+    "global": [
+      "Crypto.prototype",
+      "randomUUID"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "Element.prototype.replaceChildren",
+    "bcd": [
+      "api.Element.replaceChildren"
+    ],
+    "global": [
+      "Element.prototype",
+      "replaceChildren"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "HTMLFormElement.prototype.requestSubmit",
+    "bcd": [
+      "api.HTMLFormElement.requestSubmit"
+    ],
+    "global": [
+      "HTMLFormElement.prototype",
+      "requestSubmit"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "URL.canParse",
+    "bcd": [
+      "api.URL.canParse_static"
+    ],
+    "global": [
+      "URL",
+      "canParse"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "reportError",
+    "bcd": [
+      "api.reportError"
+    ],
+    "global": [
+      "globalThis",
+      "reportError"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "Set.prototype.union",
+    "bcd": [
+      "javascript.builtins.Set.union"
+    ],
+    "global": [
+      "Set.prototype",
+      "union"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "Set.prototype.intersection",
+    "bcd": [
+      "javascript.builtins.Set.intersection"
+    ],
+    "global": [
+      "Set.prototype",
+      "intersection"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "Set.prototype.difference",
+    "bcd": [
+      "javascript.builtins.Set.difference"
+    ],
+    "global": [
+      "Set.prototype",
+      "difference"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "Set.prototype.symmetricDifference",
+    "bcd": [
+      "javascript.builtins.Set.symmetricDifference"
+    ],
+    "global": [
+      "Set.prototype",
+      "symmetricDifference"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "Set.prototype.isSubsetOf",
+    "bcd": [
+      "javascript.builtins.Set.isSubsetOf"
+    ],
+    "global": [
+      "Set.prototype",
+      "isSubsetOf"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "Set.prototype.isSupersetOf",
+    "bcd": [
+      "javascript.builtins.Set.isSupersetOf"
+    ],
+    "global": [
+      "Set.prototype",
+      "isSupersetOf"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "Set.prototype.isDisjointFrom",
+    "bcd": [
+      "javascript.builtins.Set.isDisjointFrom"
+    ],
+    "global": [
+      "Set.prototype",
+      "isDisjointFrom"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "ShadowRoot.prototype.clonable",
+    "bcd": [
+      "api.ShadowRoot.clonable"
+    ],
+    "global": [
+      "ShadowRoot.prototype",
+      "clonable"
+    ]
+  },
+  {
+    "kind": "native",
+    "name": "CSSImportRule.prototype.supportsText",
+    "bcd": [
+      "api.CSSImportRule.supportsText"
+    ],
+    "global": [
+      "CSSImportRule.prototype",
+      "supportsText"
+    ]
+  }
+]

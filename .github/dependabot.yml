@@ -1,0 +1,31 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: daily
+    groups:
+      browser-data:
+        patterns:
+          - '@mdn/browser-compat-data'
+          - browserslist
+          - baseline-browser-mapping
+          - web-features
+      dependencies:
+        patterns:
+          - '*'
+        exclude-patterns:
+          - '@mdn/browser-compat-data'
+          - browserslist
+          - baseline-browser-mapping
+          - web-features
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns:
+          - '*'
